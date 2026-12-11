@@ -1,0 +1,14 @@
+Analysis,Highest Churn Group,Highest Churn Percentage
+Age Group,26-35,5.082346886258363
+Income Group,Below 30K,5.222896333421261
+Tenure Group,0-6 Months,9.17244678306625
+Transaction Group,0-5 Transactions,6.215357026410173
+Spending Group,Below 1K,5.191873589164786
+Balance Group,1K-5K,5.114486510995239
+Failed Payment Group,2 Failed Payments,15.777262180974477
+Support Ticket Group,Above 4 Tickets,25.906735751295333
+Login Activity Group,31-60 Days,11.608460403344809
+Region,Rural,5.388523361372533
+Employment Type,Unemployed,5.26652998462327
+App Plan,Basic,5.167282892956984
+Risk Segment,High,12.34348430978513
