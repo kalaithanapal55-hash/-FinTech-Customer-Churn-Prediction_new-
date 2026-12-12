@@ -1,5 +1,4 @@
-\
-pandas
+python 
 numpy
 matplotlib
 seaborn
@@ -8,3 +7,4 @@ streamlit
 joblib
 jupyter
 ipykernel
+plotly
